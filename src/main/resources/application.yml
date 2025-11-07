@@ -1,0 +1,5 @@
+camel:
+  kafka:
+    input-topic: test-topic
+    output-topic: processed-topic
+    brokers: localhost:9092
